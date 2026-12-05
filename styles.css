@@ -16,17 +16,20 @@ body {
     }
     
     nav {
-    text-decoration: none; 
-    background: #ff5722; 
-    color: white; 
-    padding: 8px 14px; 
-    border-radius: 5px; 
-    margin-left: 5px;
-    }
+        text-style: none;
+        background: #ff5722;
+        color: white;
+        padding: 8px 14px;
+        border-radius: 5px;
+        margin-left: 5px;
+        }
     
     section {
     background: white; 
     padding: 20px; 
     margin-top: 20px; 
     border-radius: 8px;
+    }
+    .items-list{
+        display: flex;
     }
