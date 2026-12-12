@@ -3,7 +3,7 @@ body {
     max-width: 700px; 
     margin: 0 auto; 
     padding: 20px; 
-    background-color: #a4eeab;
+    background-color: #afa4ee;
     }
     
     header {
@@ -19,7 +19,7 @@ body {
         text-style: none;
         background: #ff5722;
         color: white;
-        padding: 8px 14px;
+        padding: 86px 56px;
         border-radius: 5px;
         margin-left: 5px;
         }
